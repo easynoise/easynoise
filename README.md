@@ -1,6 +1,6 @@
 # Hi, ich bin Andrej 👋
 
-Ich baue kleine, saubere Erweiterungen, Vorlagen und Bastelprojekte. Alles liegt in thematisch sortierten Repos, je eines pro Produktfamilie.
+Ich (eigentlich Claude, aber ja :D) baue kleine, saubere Erweiterungen, Vorlagen und Bastelprojekte. Alles liegt in thematisch sortierten Repos, je eines pro Produktfamilie.
 
 ## Projekte
 
